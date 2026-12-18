@@ -15,6 +15,9 @@
   },
   "author": "Logan S. - EthyMoney",
   "license": "MIT",
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.3.0",
@@ -24,8 +27,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "nodemon": "^3.1.14"
   }
 }

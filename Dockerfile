@@ -1,5 +1,5 @@
-# Base image for nodejs (krypton, which is v24 LTS)
-FROM node:krypton
+# Base image for nodejs (lithium, which is v26 LTS - the app requires v26.15.1 or newer)
+FROM node:lithium
 
 # Set the shell to bash
 SHELL ["/bin/bash", "-c"]

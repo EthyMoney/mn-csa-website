@@ -67,7 +67,7 @@ docker run -d --name mn-csa-website -p 3000:3000 -v mn-csa-website:/usr/src/app/
 If you'd like to run the application without using Docker, you can do so by following these steps.
 
 1. Clone the repository to your machine.
-2. Install Node.js if you haven't already. You can find the installer for your operating system on the [Node.js website](https://nodejs.org/).
+2. Install Node.js if you haven't already. Version 26.15.1 or newer is required. You can find the installer for your operating system on the [Node.js website](https://nodejs.org/).
 3. Open a terminal and navigate to the directory where you cloned the repository.
 4. Run `npm install` to install the required dependencies.
 5. Now fill in your config file located in the `config` directory. You can get your Trello app key and user token from [here](https://trello.com/power-ups/admin/). You can get your board trello ID by going to each of your Trello boards and copying the ID from the URL in the address bar, it looks something like `ihy6gZJK`. Once you have these, add them to the `config.json` file.
